@@ -1,9 +1,9 @@
 cask "open-transfer" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.3.0"
-  sha256 arm:   "f6b31f0c8716fcd702ed9a6267cf2af3745e1cc62b563624c00db34158d98dc4",
-         intel: "014d2990e00183df995d7137f2c5a0fdf03b5f778505ceaa10a1f6df0144c0f6"
+  version "4.1.0"
+  sha256 arm:   "9ce01b024c159d1e86d88714d8f5626276ecd28ee05064a559bcb38b3308cc53",
+         intel: "79783ba3af9a71598796a2aac56f10bd80fc0916735fc37c83b86a02baf8a9a8"
 
   url "https://github.com/itsonu/open-transfer/releases/download/v#{version}/open-transfer-macos-#{arch}.dmg"
   name "Open Transfer"

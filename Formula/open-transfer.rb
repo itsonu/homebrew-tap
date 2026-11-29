@@ -1,7 +1,7 @@
 class OpenTransfer < Formula
   desc "Share files between nearby devices over Wi-Fi, like AirDrop"
   homepage "https://itsonu.github.io/open-transfer/"
-  version "3.3.0"
+  version "4.1.0"
   license "MIT"
 
   livecheck do
@@ -12,18 +12,18 @@ class OpenTransfer < Formula
   on_macos do
     on_arm do
       url "https://github.com/itsonu/open-transfer/releases/download/v#{version}/open-transfer-macos-arm64-cli.tar.gz"
-      sha256 "7f931d420a762a2d6968feefdc6d777ffb1ea0505a86b33bdde9299cb717b588"
+      sha256 "3785f65cb2d3ad554111c8977fc606d18631bf0ccab8736104ac38dd8d649048"
     end
     on_intel do
       url "https://github.com/itsonu/open-transfer/releases/download/v#{version}/open-transfer-macos-x64-cli.tar.gz"
-      sha256 "1ca7d7e6a9fe72531e54578c5cbf28b068f6d780a5ef376e3214fcf01b8eb7f7"
+      sha256 "a33135e23f4c7a17e6e674b1467527cccf8a7fd3f1f79c3eb9437f43e6bc8a36"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/itsonu/open-transfer/releases/download/v#{version}/open-transfer-linux-x64.tar.gz"
-      sha256 "085fe06e508f27add80ebefd479c01192dcd5914d99092bbd1ec30954e88d630"
+      sha256 "17abcc8ee68935922437ad5e18179ac02db5172ecd83e60080a10a8cc5a75318"
     end
   end
 
